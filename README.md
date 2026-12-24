@@ -38,22 +38,22 @@ Total: **205,212** lines of code across **640** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 381 · **Forks**: 20 · **Open issues**: 72 · **Contributors**: 6
+- **Stars**: 381 · **Forks**: 21 · **Open issues**: 72 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 168 · **Open PRs**: 1 · **Closed issues**: 52 · **Open issues**: 20 · **Commits**: 323
+- **Releases**: 10 · **Merged PRs**: 168 · **Open PRs**: 2 · **Closed issues**: 52 · **Open issues**: 20 · **Commits**: 323
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-24 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-24 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-26 | 0 | 10 | 1 | 0 | 1 | 10 |
-| 360d | 2025-12-28 | 6 | 156 | 1 | 51 | 19 | 266 |
-| last720d | 2025-01-02 | 10 | 168 | 1 | 52 | 20 | 323 |
+| 30d | 2026-11-24 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last60d | 2026-10-25 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 90d | 2026-09-25 | 0 | 2 | 1 | 0 | 0 | 2 |
+| last180d | 2026-06-27 | 0 | 10 | 2 | 0 | 1 | 10 |
+| 360d | 2025-12-29 | 6 | 156 | 2 | 51 | 19 | 266 |
+| last720d | 2025-01-03 | 10 | 168 | 2 | 52 | 20 | 323 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for clanker lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:25:30Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:42:09Z._
